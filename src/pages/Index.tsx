@@ -11,6 +11,9 @@ import { AboutCombined } from "@/components/portfolio/AboutCombined";
 import { Contact } from "@/components/portfolio/Contact";
 import { Footer } from "@/components/portfolio/Footer";
 import { content } from "@/content";
+import { OtherWork } from "@/components/portfolio/OtherWork";
+import { Experience } from "@/components/portfolio/Experience";
+import { About } from "@/components/portfolio/About";
 
 const Index = () => {
   useEffect(() => {
@@ -40,12 +43,15 @@ const Index = () => {
       <ScrollProgress />
       <Nav />
       <Hero />
-      <Marquee />
-      <DesignProcess />
+      <About />
       <FeaturedWork />
-      <AboutCombined />
+      <DesignProcess />
+      <Experience />
       <Contact />
       <Footer />
+      {/* <Marquee /> */}
+      {/* <OtherWork /> */}
+      {/* <AboutCombined /> */}
     </main>
   );
 };
